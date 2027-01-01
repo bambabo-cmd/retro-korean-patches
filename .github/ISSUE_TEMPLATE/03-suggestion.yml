@@ -1,28 +1,15 @@
 name: '개선 제안'
 description: '편의 기능과 사용성 관련 제안'
-title: '[제안] 게임명 - 내용'
+title: '[제안] 프로그램 - 내용'
 labels: ['enhancement']
 body:
   - type: dropdown
     id: game
     attributes:
-      label: 게임명
+      label: 프로그램
       options:
-        - 'NDS - 스커지: 하이브'
-        - 'GBC - 에스트폴리스 전기: 되살아나는 전설'
-        - 'GBC - 포욘의 던전룸 2'
-        - 'GB - 천지를 먹다'
-        - 'SFC - 카오스 시드: 풍수회랑기'
-        - 'SFC - 에스트폴리스 전기 II'
-        - 'NDS - 프론트 미션 1st'
-        - 'SFC - 실바 사가 II'
-        - 'GBA - 에스트폴리스 외전: 침묵의 유적'
-        - 'SFC - 미스틱 아크'
-        - 'SFC - 초마법대륙 WOZZ'
-        - 'SFC - 대괴수 이야기 II'
-        - 'NDS - 세븐스 드래곤'
-        - 'GBC - 스타오션: 블루스피어'
-        - '기타 (게임명을 본문에 입력)'
+        - 'Gens KO'
+        - 'MesenCE KO'
     validations:
       required: true
   - type: textarea
